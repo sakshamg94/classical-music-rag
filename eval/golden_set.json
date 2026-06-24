@@ -1,0 +1,335 @@
+{
+  "_README": "Labeled evaluation set for the Carnatic RAG. Each item: question, expected short/long answer, the source page+section the answer should come from (relevant_page/relevant_section -> used to build relevant_chunk_id at eval time as '<page>-<section>' slugified), answerable flag, optional filters, and a 'confidence' field for the author to fact-check. VERIFY every item with confidence != 'high' against the live Wikipedia page before trusting eval numbers. Wrong labels make this eval worse than none.",
+  "items": [
+    {
+      "id": "q01",
+      "question": "Which town on the banks of the Kaveri is Tyagaraja most associated with?",
+      "short_answer": "Thiruvaiyaru (or Thiruvarur)",
+      "answerable": true,
+      "relevant_page": "Tyagaraja",
+      "relevant_section": "Lead",
+      "filters": {
+        "Location": [
+          "Thiruvaiyaru"
+        ]
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "q02",
+      "question": "What are the three composers of the Carnatic music Trinity?",
+      "short_answer": "Tyagaraja, Muthuswami Dikshitar, Shyama Shastri",
+      "answerable": true,
+      "relevant_page": "Carnatic music",
+      "relevant_section": "Lead",
+      "filters": {
+        "Person": [
+          "Tyagaraja",
+          "Dikshitar",
+          "Shyama Shastri"
+        ]
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "q03",
+      "question": "In which language did Tyagaraja compose the majority of his kritis?",
+      "short_answer": "Telugu",
+      "answerable": true,
+      "relevant_page": "Tyagaraja",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q04",
+      "question": "What is a janya raga?",
+      "short_answer": "A raga derived from a melakarta (parent) raga",
+      "answerable": true,
+      "relevant_page": "Janya",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q05",
+      "question": "How many melakarta ragas are there in the Carnatic system?",
+      "short_answer": "72",
+      "answerable": true,
+      "relevant_page": "Melakarta",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q06",
+      "question": "Which mela number is Mayamalavagowla?",
+      "short_answer": "15",
+      "answerable": true,
+      "relevant_page": "Mayamalavagowla",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "q07",
+      "question": "Mayamalavagowla is traditionally the first raga taught to beginners. Why?",
+      "short_answer": "Because it eschews vivadi swaras (relatively discordant notes), has uniform distance between svara sthanas, and is symmetric, making it easier to learn.",
+      "answerable": true,
+      "relevant_page": "Mayamalavagowla",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q08",
+      "question": "Shankarabharanam corresponds to which Western scale?",
+      "short_answer": "Major scale",
+      "answerable": true,
+      "relevant_page": "Shankarabharanam (raga)",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q09",
+      "question": "Of which melakarta is Mohanam considered a janya?",
+      "short_answer": "Shankarabharanam (or Harikambhoji)",
+      "answerable": true,
+      "relevant_page": "Mohanam",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q10",
+      "question": "How many swaras does Mohanam use in its scale?",
+      "short_answer": "Five",
+      "answerable": true,
+      "relevant_page": "Mohanam",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "q11",
+      "question": "What honorific title is M. S. Subbulakshmi widely known by, and what major award did she receive?",
+      "short_answer": "Bharat Ratna",
+      "answerable": true,
+      "relevant_page": "M. S. Subbulakshmi",
+      "relevant_section": "Lead",
+      "filters": {
+        "Person": [
+          "Subbulakshmi"
+        ]
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "q12",
+      "question": "M. S. Subbulakshmi was the first musician to receive which honour at the United Nations?",
+      "short_answer": "She was the first Indian musician invited to sing at the United Nations.",
+      "answerable": true,
+      "relevant_page": "M. S. Subbulakshmi",
+      "relevant_section": "Lead",
+      "filters": {
+        "Location": [
+          "United Nations"
+        ]
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "q13",
+      "question": "What vocal style or bani is G. N. Balasubramaniam known for pioneering?",
+      "short_answer": "A fast-paced, breezy style",
+      "answerable": true,
+      "relevant_page": "G. N. Balasubramaniam",
+      "relevant_section": "Lead",
+      "filters": {
+        "Person": [
+          "Balasubramaniam"
+        ]
+      },
+      "confidence": "low"
+    },
+    {
+      "id": "q14",
+      "question": "T. M. Krishna is known for outspoken views on which social issue in Carnatic music?",
+      "short_answer": "Caste and access/elitism in the Carnatic establishment",
+      "answerable": true,
+      "relevant_page": "T. M. Krishna",
+      "relevant_section": "Lead",
+      "filters": {
+        "Person": [
+          "Krishna"
+        ]
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "q15",
+      "question": "Which prestigious title did Semmangudi Srinivasa Iyer hold?",
+      "short_answer": "Pitamaha",
+      "answerable": true,
+      "relevant_page": "Semmangudi Srinivasa Iyer",
+      "relevant_section": "Lead",
+      "filters": {
+        "Person": [
+          "Semmangudi"
+        ]
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "q16",
+      "question": "Muthuswami Dikshitar's compositions are notable for being predominantly in which language?",
+      "short_answer": "Sanskrit",
+      "answerable": true,
+      "relevant_page": "Muthuswami Dikshitar",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q17",
+      "question": "What is the group of compositions Muthuswami Dikshitar wrote on the goddess Kamalamba called?",
+      "short_answer": "Kamalamba Navavarana kritis",
+      "answerable": true,
+      "relevant_page": "Muthuswami Dikshitar",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "low"
+    },
+    {
+      "id": "q18",
+      "question": "Shyama Shastri was a contemporary of which two other composers?",
+      "short_answer": "Tyagaraja and Muthuswami Dikshitar",
+      "answerable": true,
+      "relevant_page": "Shyama Shastri",
+      "relevant_section": "Lead",
+      "filters": {
+        "Person": [
+          "Tyagaraja",
+          "Dikshitar"
+        ]
+      },
+      "confidence": "high"
+    },
+    {
+      "id": "q19",
+      "question": "What defines the arohana and avarohana of a raga?",
+      "short_answer": "The ascending and descending scale of notes",
+      "answerable": true,
+      "relevant_page": "Raga",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "q20",
+      "question": "The Tyagaraja Aradhana festival is held annually in which town?",
+      "short_answer": "Thiruvaiyaru",
+      "answerable": true,
+      "relevant_page": "Thiruvaiyaru",
+      "relevant_section": "Lead",
+      "filters": {
+        "Location": [
+          "Thiruvaiyaru"
+        ]
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "q21",
+      "question": "What is the Pancharatna kritis set composed by Tyagaraja?",
+      "short_answer": "A group of five gem kritis",
+      "answerable": true,
+      "relevant_page": "Tyagaraja",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "medium"
+    },
+    {
+      "id": "q22",
+      "question": "Which deity was the primary subject of Tyagaraja's devotional compositions?",
+      "short_answer": "Rama",
+      "answerable": true,
+      "relevant_page": "Tyagaraja",
+      "relevant_section": "Lead",
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "q23",
+      "question": "What year did M. S. Subbulakshmi win the Bharat Ratna?",
+      "short_answer": "1998",
+      "answerable": true,
+      "relevant_page": "M. S. Subbulakshmi",
+      "relevant_section": "Lead",
+      "filters": {
+        "Year": [
+          "1998"
+        ]
+      },
+      "confidence": "medium"
+    },
+    {
+      "id": "u01",
+      "question": "What smartphone did Tyagaraja prefer?",
+      "short_answer": "None",
+      "answerable": false,
+      "relevant_page": null,
+      "relevant_section": null,
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "u02",
+      "question": "Who won the Carnatic music Grammy in 2030?",
+      "short_answer": "None",
+      "answerable": false,
+      "relevant_page": null,
+      "relevant_section": null,
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "u03",
+      "question": "What is the stock price of the Madras Music Academy?",
+      "short_answer": "None",
+      "answerable": false,
+      "relevant_page": null,
+      "relevant_section": null,
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "u04",
+      "question": "How many calories does a typical Carnatic concert burn for a listener?",
+      "short_answer": "None",
+      "answerable": false,
+      "relevant_page": null,
+      "relevant_section": null,
+      "filters": null,
+      "confidence": "high"
+    },
+    {
+      "id": "f01",
+      "question": "Tell me about a composer associated with Thiruvaiyaru.",
+      "short_answer": "Tyagaraja",
+      "answerable": true,
+      "relevant_page": "Tyagaraja",
+      "relevant_section": "Lead",
+      "filters": {
+        "Location": [
+          "Thiruvaiyaru"
+        ],
+        "Person": [
+          "Tyagaraja"
+        ]
+      },
+      "confidence": "high"
+    }
+  ]
+}

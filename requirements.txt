@@ -1,0 +1,12 @@
+# Core (required)
+requests>=2.31
+mwparserfromhell>=0.6
+numpy>=1.24
+openai>=1.30          # used only when RAG_API_KEY is set (embeddings, generation, judge)
+
+# Dev / eval
+pytest>=8.0
+
+# Optional: cross-encoder reranking. Heavy (pulls torch); install only if you
+# want the reranker. The system runs fine on hybrid+RRF without it.
+#   pip install sentence-transformers>=2.7
